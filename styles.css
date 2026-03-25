@@ -1,0 +1,150 @@
+:root{
+    --primary-color: #223;
+    --secondary-color: gray;
+    --screen-color: #DDEDAD;
+    --primaryColorfull-color: orange;
+    --secondaryColorfull-color: orangered;
+}
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.main_container{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    width: 100%;
+    margin: 50px auto;
+    padding: 10px 0 20px 0;
+    background-color: var(--primary-color);
+    border-radius: 10px 10px 40px 40px;
+
+}
+.decoration_container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.calculator_text{
+    color: var(--secondaryColorfull-color);
+    letter-spacing: 1.2px;
+}
+
+.lines{
+    width: 100px;
+    height: 30px;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.lines > div{
+    width: 2px;
+    height: 100%;
+    border: 1px solid var(--primary-color);
+}
+
+.keyboard_options{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.keyboard_options > button{
+    background-color: aliceblue;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin: 10px 0 5px;
+    font-size: 20px;
+    border: 1px solid var(--primary-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.2s ease;
+}
+.keyboard_options > button:nth-child(1):active{
+    background-color: var(--secondaryColorfull-color);
+    color: white;
+}
+#del:active{
+    background-color: var(--primaryColorfull-color);
+    color: white;
+}
+
+.operation_screen{
+    width: 90%;
+    height: 60px;
+    margin: auto;
+    border-radius: 10px;
+    background-color: var(--screen-color);
+    border: 2px solid var(--secondary-color);
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: flex-end;
+    padding: 0 10px 0 10px;
+    overflow-x: auto;
+    
+}
+
+.num_of_screen{
+    font-size: 30px;
+    white-space: pre;
+}
+
+.keyboard_container{
+    width: 90%;
+    background-color: var(--secondary-color);
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+.keyboard{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.keyboard > button{
+    background-color: aliceblue;
+    padding: 20px;
+    font: normal 20px arial;
+    text-align: center;
+    width: 80px;
+    margin: 5px;
+    border-radius: 10px;
+    border: 1px solid var(--primary-color);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.keyboard > button:hover, .keyboard_options > button:hover{
+    background-color: rgb(230, 236, 241);
+}
+.keyboard > button:active{
+    background-color: #C1E2FF;
+    transform: scale(0.95);
+}
+
+.keyboard >button:last-of-type{
+    color: var(--secondaryColorfull-color);
+    font-weight: 500;
+    border: 1px solid var(--secondaryColorfull-color);
+}
+.btn-equal {
+    background-color: var(--primaryColorfull-color) !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+.keyboard >button:last-of-type:active{
+    background-color: var(--secondaryColorfull-color);
+    color: white
+}
+
+@media(max-width: 400px){
+    .main_container{
+        width: 95%;
+    }
+}

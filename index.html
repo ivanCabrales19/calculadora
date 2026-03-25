@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Calculadora web interactiva construida con HTML5, CSS Y JavaScript. Incluye operaciones básicas y diseño responsivo."
+    />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="./asset/calculator-solid-full.svg"
+    />
+    <title>Calculadora</title>
+    <meta property="og:title" content="Mi Calculadora JS" />
+    <meta
+      property="og:description"
+      content="Proyecto de calculadora funcional."
+    />
+    <meta
+      property="og:image"
+      content="https://res.cloudinary.com/do9gbwaoj/image/upload/v1766428800/logo_de_van_yvnyh4.webp"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="main_container">
+      <div class="decoration_container">
+        <span class="calculator_text">CALCULADORA</span>
+        <div class="lines">
+          <div aria-hidden="true"></div>
+          <div aria-hidden="true"></div>
+          <div aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="operation_screen">
+        <span class="num_of_screen"></span>
+      </div>
+      <div class="keyboard_options">
+        <button
+          type="button"
+          id="clean"
+          aria-label="Limpiar pantalla de la calculadora"
+        >
+          AC
+        </button>
+        <button
+          type="button"
+          id="del"
+          aria-label="boton para eliminar último número"
+        >
+          DEL
+        </button>
+      </div>
+      <div class="keyboard_container">
+        <div class="keyboard">
+          <button type="button" class="btn-num">7</button>
+          <button type="button" class="btn-num">8</button>
+          <button type="button" class="btn-num">9</button>
+          <button
+            aria-label="operador de división"
+            type="button"
+            class="btn-op"
+          >
+            /
+          </button>
+        </div>
+        <div class="keyboard">
+          <button type="button" class="btn-num">4</button>
+          <button type="button" class="btn-num">5</button>
+          <button type="button" class="btn-num">6</button>
+          <button
+            aria-label="operador de multiplicación"
+            type="button"
+            class="btn-op"
+          >
+            *
+          </button>
+        </div>
+        <div class="keyboard">
+          <button type="button" class="btn-num">1</button>
+          <button type="button" class="btn-num">2</button>
+          <button type="button" class="btn-num">3</button>
+          <button aria-label="operador de resta" type="button" class="btn-op">
+            -
+          </button>
+        </div>
+        <div class="keyboard">
+          <button type="button" class="btn-num">0</button>
+          <button type="button" class="btn-num">00</button>
+          <button
+            aria-label="simbolo aritmético de igual"
+            type="button"
+            class="btn-equal"
+          >
+            =
+          </button>
+          <button aria-label="operador de suma" type="button" class="btn-op">
+            +
+          </button>
+        </div>
+      </div>
+    </div>
+    <script defer src="index.js"></script>
+  </body>
+</html>
